@@ -1,0 +1,48 @@
+# Dataset and generated model artifacts
+**/data/
+**/artifacts/
+**/checkpoints/
+/lab5/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Notebook/runtime caches; retain the submitted notebook and its outputs
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+.venv/
+venv/
+env/
+
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+kaggle.json
+credentials.json
+service-account*.json
+*.pem
+*.key
+.aws/
+.ssh/
+
+# Temporary files, local exports and editor/OS metadata
+/tmp/
+/input/
+/output/
+/github_publish/
+*.zip
+*.log
+~$*
+*.tmp
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
