@@ -2,7 +2,6 @@
 
 **Sinh viên:** Lương Trần Kim Ngọc  
 **MSSV:** 24521157  
-**Học phần:** DS201 - Deep Learning trong Khoa học Dữ liệu
 
 ## Tệp nộp bài
 
